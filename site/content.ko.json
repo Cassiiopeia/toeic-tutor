@@ -1,0 +1,101 @@
+{
+  "lang": "ko",
+  "page": "index.html",
+  "title": "toeic-tutor: 답 말고 근거를 채점하는 토익 튜터",
+  "description": "토익 RC와 토익스피킹을 문제 풀이, 근거 말하기, 직접 교정, 다시, 카드, 복습으로 훈련하는 Claude Code 튜터",
+  "brand": "toeic-tutor",
+  "mark": "T",
+  "accent": "#c2410c", "accent_deep": "#9a3412", "tint": "#ffedd5", "ring": "#fed7aa",
+  "repo_url": "https://github.com/Cassiiopeia/toeic-tutor",
+  "skip": "본문으로 건너뛰기",
+  "nav_label": "페이지 안 이동", "links_label": "다른 페이지",
+  "nav": {"features": "특징", "start": "시작하기", "diagnose": "약점 찾기", "faq": "질문"},
+  "docs": {"label": "문서", "href": "https://github.com/Cassiiopeia/toeic-tutor/tree/main/docs"},
+  "hero": {
+    "tag": "토익 RC · 토익스피킹 Claude Code 튜터",
+    "h1_1": "답 말고,",
+    "h1_em": "근거를",
+    "h1_3": "채점합니다",
+    "lead": "<b>문제 풀이, 근거 말하기, 직접 교정, 다시, 카드, 복습.</b> clone 해서 <code>/toeic init</code> 한 번이면 자기 수준에 맞게 시작합니다.",
+    "cta": "시작하기", "cta_href": "#start",
+    "second": "문서 읽기", "second_href": "https://github.com/Cassiiopeia/toeic-tutor/tree/main/docs"
+  },
+  "card": {"title": "Claude Code", "lines": [
+    "{m}# 점수, 목표, 성적표, 진단 22문제{/m}",
+    "{a}/toeic init{/a}",
+    "{m}# RC 훈련: 복습 카드 먼저, 문제 하나씩{/m}",
+    "{a}/toeic rc{/a}",
+    "{m}# 토스 훈련{/m}",
+    "{a}/toeic speaking{/a}"
+  ]},
+  "output": {"title": "매 세션", "lines": [
+    "{m}1{/m} 복습 카드",
+    "{m}2{/m} 문제 하나",
+    "{m}3{/m} 정답 + 유형 + {a}근거{/a}",
+    "{m}4{/m} 판정 {g}정답{/g} · {y}근거{/y} · {r}함정{/r}",
+    "{m}5{/m} 틀리면 다시, 그리고 카드"
+  ]},
+  "quote": "기출도 교재도 없습니다. 조수가 규격서대로 매번 새로 만들어서 외워지지 않습니다.",
+  "features": {
+    "title": "느낌 말고, 측정값으로",
+    "lead": "어느 파트에서 틀리는지는 느낌으로 못 짚습니다. 측정값이 있으면 측정값이 이깁니다.",
+    "items": [
+      {"h": "RC Part 5·6·7", "p": "조수가 매번 새 문제를 만들고, 답이 아니라 <b>근거</b>를 채점합니다. 함정은 <code>rc/traps.md</code>의 T-번호로 짚습니다."},
+      {"h": "토익스피킹 Q3~Q11", "p": "<b>타이핑</b>으로 답하면 내용, 구조, 문법, 어휘, 분량을 봅니다. 토스가 처음이면 <a href=\"https://github.com/Cassiiopeia/toeic-tutor/blob/main/speaking/onboarding.md\">onboarding</a>부터."},
+      {"h": "매번 새 문제", "p": "<code>rc/generation.md</code>와 <code>speaking/generation.md</code> 규격대로 만듭니다. 규격서가 있어서 쉬운 문제만 나오지 않습니다."},
+      {"h": "처방으로 표적 정하기", "p": "성적표가 있으면 표로 보여 주고 확인을 받은 뒤 <code>rc/prescriptions.md</code>의 항목별 처방으로 표적을 정합니다. 개인 항목값이 점수대 평균을 이깁니다."},
+      {"h": "복습 카드와 오답 기록", "p": "<code>scripts/review.py</code>가 복습 카드를, <code>scripts/log.py</code>가 풀이 기록과 유형·함정별 약점을 관리합니다."},
+      {"h": "내 기록은 로컬에", "p": "<code>my/</code>에만 쌓이고 git에 올라가지 않습니다. 성적표 PDF 같은 개인 파일은 <code>private/</code>에 두고, <code>init.py</code>가 <code>.gitignore</code> 줄을 직접 채웁니다."}
+    ]
+  },
+  "start": {
+    "title": "시작하기",
+    "lead": "파이썬 3이 필요합니다 (표준 라이브러리만 씁니다). Windows에서는 <code>python3</code>가 Microsoft Store 스텁이라 아무 출력 없이 끝나니 <code>python</code>으로 부릅니다.",
+    "steps": [
+      {"h": "받아서 Claude Code를 엽니다", "tabs": [
+        {"label": "bash", "code": "git clone https://github.com/Cassiiopeia/toeic-tutor.git && cd toeic-tutor\nclaude"}
+      ]},
+      {"h": "처음 한 번 init", "p": "점수, 목표, 성적표(있으면), 진단 22문제, 토스 2문항, 소재 캐기까지 합니다.", "tabs": [
+        {"label": "Claude Code", "code": "/toeic init"}
+      ]},
+      {"h": "매일 하나씩, 시험 직전엔 모의", "p": "인자 없이 <code>/toeic</code>만 입력하면 진도를 보고 오늘 할 것을 고릅니다.", "tabs": [
+        {"label": "오늘 것", "code": "/toeic"},
+        {"label": "RC", "code": "/toeic rc"},
+        {"label": "스피킹", "code": "/toeic speaking"},
+        {"label": "모의", "code": "/toeic mock rc\n/toeic mock speaking"},
+        {"label": "시험 뒤", "code": "/toeic debrief"}
+      ]}
+    ]
+  },
+  "table": {
+    "id": "diagnose",
+    "title": "약점은 어떻게 찾나",
+    "lead": "<code>/toeic init</code>이 셋 중 쓸 수 있는 것을 위에서부터 찾습니다.",
+    "head": ["자료", "순위"],
+    "rows": [
+      ["<b>공식 성적표 ABILITIES MEASURED</b>: RC·LC 다섯 항목의 정답률과 같은 회차 응시자 평균", "1순위", "ok"],
+      ["<b>무료 온라인 레벨테스트</b>: 실제 형식 50문항의 파트별 분석", "2순위", "ac"],
+      ["<b>조수가 내는 진단 22문제</b>: 근거를 말하게 해서 왜 틀리는지 봄", "3순위", "warn"]
+    ],
+    "note": "1·2는 <b>무엇이</b> 약한지를, 3은 <b>왜</b> 틀리는지를 잽니다. 서로 대체재가 아니라 보완재입니다."
+  },
+  "faq": {
+    "title": "자주 묻는 질문",
+    "items": [
+      {"q": "리스닝도 되나요?", "a": "리스닝은 없습니다. 발음과 억양도 보지 않습니다. 조수가 소리를 못 내기 때문입니다. Q1-2 읽기는 <code>speaking/q1-2-read-aloud.md</code>로 자습하고, 조수는 채점하지 않습니다."},
+      {"q": "문제는 어디서 오나요?", "a": "조수가 <code>rc/generation.md</code>와 <code>speaking/generation.md</code> 규격대로 매번 새로 만듭니다. 카탈로그, 함정, 규격서를 고치는 PR도 실제 기출 문제를 옮기지 않고 형식만 재현합니다."},
+      {"q": "성적표가 없어도 되나요?", "a": "됩니다. 무료 레벨테스트나 조수가 내는 진단 22문제로 시작합니다. 성적표는 최근 2년 안에 응시한 경우에만 쓸 수 있습니다."},
+      {"q": "내 기록이 공개되지 않나요?", "a": "이 레포는 공개라 개인 파일이 한 번 커밋되면 그대로 공개됩니다. 그래서 <code>my/</code>, <code>private/</code>, 루트의 <code>*.pdf</code>·<code>*.png</code>를 <code>.gitignore</code>가 막고, <code>init.py</code>가 매번 확인해 빠진 줄만 넣습니다."},
+      {"q": "규칙은 어디에 있나요?", "a": "전체 규칙은 <a href=\"https://github.com/Cassiiopeia/toeic-tutor/blob/main/CLAUDE.md\">CLAUDE.md</a>, 설계 배경은 <a href=\"https://github.com/Cassiiopeia/toeic-tutor/blob/main/docs/superpowers/specs/2026-09-08-toeic-tutor-design.md\">설계 스펙</a>에 있습니다."}
+    ]
+  },
+  "links": [
+    {"label": "소스", "href": "https://github.com/Cassiiopeia/toeic-tutor"},
+    {"label": "문서", "href": "https://github.com/Cassiiopeia/toeic-tutor/tree/main/docs"},
+    {"label": "릴리스", "href": "https://github.com/Cassiiopeia/toeic-tutor/releases"},
+    {"label": "이슈", "href": "https://github.com/Cassiiopeia/toeic-tutor/issues"}
+  ],
+  "back_top": "맨 위로",
+  "footnote": "만든 사람 @Cassiiopeia.",
+  "choose": "명령 고르기", "copy": "복사", "copied": "복사했어요.", "copy_failed": "복사하지 못했어요. 직접 선택해 주세요."
+}

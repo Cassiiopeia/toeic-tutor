@@ -3,6 +3,8 @@
 토익 RC 와 토익스피킹을 **문제 풀이 → 근거 말하기 → 직접 교정 → 다시 → 카드 → 복습** 으로 훈련하는 Claude Code 튜터.
 clone 해서 `/toeic init` 한 번이면 자기 수준에 맞게 시작한다.
 
+[웹사이트](https://cassiiopeia.github.io/toeic-tutor/) · [문서](docs/) · [릴리스](https://github.com/Cassiiopeia/toeic-tutor/releases)
+
 ## 하는 것 / 못 하는 것
 
 - **RC(Reading)** — Part 5·6·7. 조수가 매번 새 문제를 만들고, 답이 아니라 **근거**를 채점한다.
