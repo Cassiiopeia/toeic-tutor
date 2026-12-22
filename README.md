@@ -140,6 +140,6 @@ toeic-tutor/
 ---
 
 <!-- AUTO-VERSION-SECTION: DO NOT EDIT MANUALLY -->
-## 최신 버전 : v0.1.3 (2026-09-10)
+## 최신 버전 : v0.1.4 (2026-12-22)
 
 [전체 버전 기록 보기](CHANGELOG.md)
