@@ -1,13 +1,31 @@
 {
   "metadata": {
-    "lastUpdated": "2026-09-10T00:48:15Z",
-    "currentVersion": "0.1.4",
+    "lastUpdated": "2026-12-22T02:09:23Z",
+    "currentVersion": "0.1.5",
     "projectTypes": [
       "basic"
     ],
-    "totalReleases": 4
+    "totalReleases": 5
   },
   "releases": [
+    {
+      "version": "0.1.5",
+      "project_types": [
+        "basic"
+      ],
+      "date": "2026-12-22",
+      "pr_number": null,
+      "raw_summary": "## [0.1.5]\n\n### 🔧 변경사항\n- GitHub Pages 소개 페이지 만들기 : design : 소개 페이지와 gh-pages 배포 워크플로 추가, README에 웹사이트 링크 https://github.com/Cassiiopeia/toeic-tutor/issues/1",
+      "parsed_changes": {
+        "변경사항": {
+          "title": "🔧 변경사항",
+          "items": [
+            "GitHub Pages 소개 페이지 만들기 : design : 소개 페이지와 gh-pages 배포 워크플로 추가, README에 웹사이트 링크 https://github.com/Cassiiopeia/toeic-tutor/issues/1"
+          ]
+        }
+      },
+      "parse_method": "markdown"
+    },
     {
       "version": "0.1.4",
       "project_types": [

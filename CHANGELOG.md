@@ -1,7 +1,14 @@
 # Changelog
 
-**현재 버전:** 0.1.4  
-**마지막 업데이트:** 2026-09-10T00:48:15Z  
+**현재 버전:** 0.1.5  
+**마지막 업데이트:** 2026-12-22T02:09:23Z  
+
+---
+
+## [0.1.5] - 2026-12-22
+
+**🔧 변경사항**
+- GitHub Pages 소개 페이지 만들기 : design : 소개 페이지와 gh-pages 배포 워크플로 추가, README에 웹사이트 링크 https://github.com/Cassiiopeia/toeic-tutor/issues/1
 
 ---
 

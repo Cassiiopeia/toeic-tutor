@@ -25,11 +25,11 @@
 # - basic: version.yml only
 # ===
 
-version: "0.1.4"
-version_code: 5  # app build number
+version: "0.1.5"
+version_code: 6  # app build number
 project_types: ["basic"] # first entry is primary
 metadata:
-  last_updated: "2026-09-10"
+  last_updated: "2026-12-22"
   last_updated_by: "Cassiiopeia"
   default_branch: "main"
   integration_date: "2026-09-09"
